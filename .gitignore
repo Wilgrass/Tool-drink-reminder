@@ -1,0 +1,32 @@
+# PyInstaller 产物
+build/
+dist/
+*.spec.bak
+
+# 安装包产物（按需提交，默认忽略避免仓库膨胀）
+installer/*.exe
+
+# 用户运行时数据
+water_data.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# 系统
+Thumbs.db
+.DS_Store
+
+# 工具配置
+.claude/
+
+# 推送脚本（含本地代理地址，不进仓库）
+push.ps1
